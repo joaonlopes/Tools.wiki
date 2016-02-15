@@ -1,7 +1,4 @@
-Temporary paste
-
-
-#!/usr/bin/python
+`#!/usr/bin/python
 
 import os
 import sys
@@ -37,3 +34,4 @@ def main(argv):
 if __name__ == '__main__':
     sys.exit(main(sys.argv))
 
+`
